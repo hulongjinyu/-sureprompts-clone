@@ -1,0 +1,1225 @@
+[
+  {
+    "slug": "sora",
+    "name": "Sora 2",
+    "vendor": "OpenAI",
+    "category": "video",
+    "official_url": "https://openai.com/sora",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "OpenAI's flagship text-to-video model. Sora 2 generates cinematic short clips up to 720p with audio, and is bundled inside ChatGPT Plus/Pro.",
+    "key_features": [
+      "Text-to-video with synced audio",
+      "720p / 1080p output on Pro",
+      "Storyboard-style multi-shot editing",
+      "Available inside the Sora app and ChatGPT"
+    ],
+    "best_for": [
+      "short film",
+      "advertising",
+      "social media",
+      "storyboarding"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "veo-3",
+    "name": "Veo 3",
+    "vendor": "Google DeepMind",
+    "category": "video",
+    "official_url": "https://deepmind.google/models/veo/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "Google DeepMind's state-of-the-art video model with native audio and up to 4K output. Access via the Gemini app, Google Flow and Vertex AI.",
+    "key_features": [
+      "Native audio + video generation",
+      "Up to 4K resolution",
+      "Real-world physics simulation",
+      "Available in Gemini / Flow"
+    ],
+    "best_for": [
+      "cinematic ads",
+      "product demos",
+      "youtube shorts",
+      "concept films"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "kling",
+    "name": "Kling 2.0",
+    "vendor": "Kuaishou",
+    "category": "video",
+    "official_url": "https://klingai.com",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 8,
+    "free_tier": true,
+    "description_en": "Kuaishou's Kling AI 2.0 delivers long-form clips (up to 2 minutes) with strong anatomical accuracy and cinematic camera control, ranked among the top Chinese video models.",
+    "key_features": [
+      "Up to 2-min clips at 1080p",
+      "Multi-image reference for consistency",
+      "Strong human motion & lip-sync",
+      "Global web + app access"
+    ],
+    "best_for": [
+      "short drama",
+      "vlog",
+      "product ads",
+      "character animation"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "jimeng",
+    "name": "Jimeng (Dreamina)",
+    "vendor": "ByteDance",
+    "category": "video",
+    "official_url": "https://dreamina.capcut.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "ByteDance's all-in-one AI creative platform (Jimeng in China, Dreamina globally). Generates cinematic images, videos and talking avatars from text, images or audio.",
+    "key_features": [
+      "Text/image/audio to video",
+      "Seedance 2.0 video model",
+      "Digital-human & talking avatars",
+      "Free daily credits"
+    ],
+    "best_for": [
+      "tiktok content",
+      "e-commerce product video",
+      "storyboards",
+      "AI avatars"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "pika",
+    "name": "Pika 2.0",
+    "vendor": "Pika Labs",
+    "category": "video",
+    "official_url": "https://pikaslabs.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Pika Labs' fast, generous-free-tier video model with cinematic motion and popular meme templates (Pikaffects, hug, muscle, etc.).",
+    "key_features": [
+      "Fast image-to-video",
+      "Meme template packs",
+      "Cinematic motion presets",
+      "10-second clips at 1080p"
+    ],
+    "best_for": [
+      "social media",
+      "meme videos",
+      "creative ads",
+      "quick iterations"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "runway-gen3",
+    "name": "Runway Gen-3 Alpha",
+    "vendor": "Runway",
+    "category": "video",
+    "official_url": "https://runwayml.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Runway's flagship video model with major improvements in fidelity, motion and consistency. Popular with pro film-makers for cinematic short-form video.",
+    "key_features": [
+      "High-fidelity motion & lighting",
+      "Act-One character performance",
+      "Middle keyframes & video expansion",
+      "Pro-grade editing suite"
+    ],
+    "best_for": [
+      "film production",
+      "music video",
+      "commercials",
+      "vfx"
+    ],
+    "compatible_prompt_slugs": [
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "massive-volcanic-eruption-splits-the-night-sky",
+      "colleague-won-t-return-the-loan-parking-lot-showdown",
+      "magnitude-9-earthquake-splits-a-city-street-in-two",
+      "sugar-mama-contract-persian-elite-vs-innocent-kitten"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "luma-dream-machine",
+    "name": "Luma Dream Machine",
+    "vendor": "Luma AI",
+    "category": "video",
+    "official_url": "https://lumalabs.ai/dream-machine",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Luma AI's video generator powered by the Ray model. Excels at 3D-aware video, spatial consistency and smooth cinematic camera moves.",
+    "key_features": [
+      "Photorealistic video from text/image",
+      "3D-aware camera motion (NeRF)",
+      "1080p output, up to 20s",
+      "Free generations on signup"
+    ],
+    "best_for": [
+      "3d concept video",
+      "product turntables",
+      "cinematic camera moves",
+      "storyboarding"
+    ],
+    "compatible_prompt_slugs": [
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "massive-volcanic-eruption-splits-the-night-sky",
+      "magnitude-9-earthquake-splits-a-city-street-in-two",
+      "tsunami-wall-overwhelms-a-coastal-village",
+      "wildfire-sweeps-through-a-redwood-forest",
+      "category-5-tornado-tears-through-a-wheat-field"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "vidu",
+    "name": "Vidu Q3",
+    "vendor": "Shengshu Technology",
+    "category": "video",
+    "official_url": "https://www.vidu.com",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 8,
+    "free_tier": true,
+    "description_en": "Shengshu's Vidu Q3 world-generation model brings text-to-video, image-to-video and reference-to-video with industry-first joint audio-video generation.",
+    "key_features": [
+      "Reference-to-video with subject consistency",
+      "Native audio + video generation",
+      "Long-duration clips",
+      "Available in China (vidu.cn) and globally (vidu.com)"
+    ],
+    "best_for": [
+      "character-consistent short film",
+      "advertising",
+      "anime-style video",
+      "story storyboards"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel",
+      "massive-volcanic-eruption-splits-the-night-sky",
+      "finger-rubbing-miniature-baby-s-back-blissfully",
+      "magnitude-9-earthquake-splits-a-city-street-in-two"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "hailuo",
+    "name": "Hailuo AI Video",
+    "vendor": "MiniMax",
+    "category": "video",
+    "official_url": "https://hailuoai.video",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "MiniMax's Hailuo AI produces highly-detailed short videos with a Video Agent workflow that can chain multiple shots into a cohesive scene.",
+    "key_features": [
+      "Video Agent for multi-shot scenes",
+      "Strong physical realism",
+      "Text and image-to-video",
+      "9:16 vertical and 16:9 support"
+    ],
+    "best_for": [
+      "short drama",
+      "vertical social video",
+      "product ads",
+      "character scenes"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "typhoon-makes-landfall-colossal-waves-slam-coast",
+      "office-blame-shift-husky-boss-vs-golden-retriever-newbie",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "pixverse",
+    "name": "PixVerse V6",
+    "vendor": "PixVerse",
+    "category": "video",
+    "official_url": "https://app.pixverse.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "PixVerse is a free-friendly AI video generator with viral template packs (transitions, motion control, speech). Popular with creators for meme-style clips.",
+    "key_features": [
+      "Viral video templates",
+      "Motion control & multi-shot",
+      "Text/image/audio to video",
+      "Free daily credits"
+    ],
+    "best_for": [
+      "meme videos",
+      "viral shorts",
+      "tiktok content",
+      "quick experiments"
+    ],
+    "compatible_prompt_slugs": [
+      "miniature-kitten-duo-sync-beat-duo-dance-playful-vibes",
+      "miniature-baby-shower-under-a-palm-sized-sprinkler",
+      "miniature-kitten-duo-sync-beat-duo-dance-ultra-cute-vibes",
+      "miniature-baby-wrapped-like-a-spring-roll-in-a-towel",
+      "miniature-kitten-duo-sync-beat-duo-dance-high-energy-vibes",
+      "finger-rubbing-miniature-baby-s-back-blissfully"
+    ],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "midjourney",
+    "name": "Midjourney",
+    "vendor": "Midjourney",
+    "category": "image",
+    "official_url": "https://www.midjourney.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 10,
+    "free_tier": false,
+    "description_en": "Midjourney is the industry benchmark for stylized AI image generation. Known for its painterly aesthetic, huge community and 4-tier subscription plans starting at $10/mo.",
+    "key_features": [
+      "Best-in-class artistic aesthetic",
+      "V6 model with tighter prompt adherence",
+      "Style references & niji anime",
+      "Commercial rights on all paid tiers"
+    ],
+    "best_for": [
+      "concept art",
+      "book covers",
+      "album art",
+      "brand campaigns"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "flux",
+    "name": "FLUX.2",
+    "vendor": "Black Forest Labs",
+    "category": "image",
+    "official_url": "https://bfl.ai/",
+    "affiliate_url": "",
+    "pricing_model": "usage-based",
+    "starting_price_usd": 0,
+    "free_tier": true,
+    "description_en": "Black Forest Labs' FLUX.2 image model delivers production-grade consistency for characters, styles and product photography. Available via API and dozens of third-party UIs.",
+    "key_features": [
+      "Photo-real character consistency",
+      "Precision compositional controls",
+      "Product-in-scene relighting",
+      "Available on Replicate, Fal, and others"
+    ],
+    "best_for": [
+      "product photography",
+      "brand consistency",
+      "character design",
+      "photoreal render"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "dalle-3",
+    "name": "DALL·E 3",
+    "vendor": "OpenAI",
+    "category": "image",
+    "official_url": "https://openai.com/index/dall-e-3/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "OpenAI's DALL·E 3 is built natively into ChatGPT. Best-in-class prompt adherence and free access for all ChatGPT users, plus API access for developers.",
+    "key_features": [
+      "Native prompt refinement via ChatGPT",
+      "Excellent word/typography rendering",
+      "Free access inside ChatGPT",
+      "API for developers"
+    ],
+    "best_for": [
+      "marketing copy visuals",
+      "iterative prompt work",
+      "typography images",
+      "quick ideation"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "jimeng-image",
+    "name": "Jimeng Image (Seedream)",
+    "vendor": "ByteDance",
+    "category": "image",
+    "official_url": "https://dreamina.capcut.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "ByteDance Jimeng/Dreamina Seedream 4.0 image model — strong on cinematic looks, Asian faces and image fusion editing, with a generous free tier.",
+    "key_features": [
+      "Seedream 4.0 image model",
+      "Image fusion & canvas editing",
+      "Text-in-image support",
+      "Free daily credits"
+    ],
+    "best_for": [
+      "poster design",
+      "e-commerce",
+      "chinese typography",
+      "photo editing"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "ideogram",
+    "name": "Ideogram 4",
+    "vendor": "Ideogram",
+    "category": "image",
+    "official_url": "https://ideogram.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 8,
+    "free_tier": true,
+    "description_en": "Ideogram specializes in accurate text and typography inside generated images — logos, posters, and word-heavy designs render cleanly.",
+    "key_features": [
+      "State-of-the-art text rendering",
+      "Design & poster templates",
+      "Free tier with 10 daily generations",
+      "SDK for Python & Node.js"
+    ],
+    "best_for": [
+      "logo mockups",
+      "posters",
+      "typographic art",
+      "social banners"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "stable-diffusion",
+    "name": "Stable Diffusion 3.5",
+    "vendor": "Stability AI",
+    "category": "image",
+    "official_url": "https://stability.ai/",
+    "affiliate_url": "",
+    "pricing_model": "usage-based",
+    "starting_price_usd": 0,
+    "free_tier": true,
+    "description_en": "Stability AI's open-source Stable Diffusion 3.5 is the most-forked image model. Run locally, on Comfy/Automatic1111 or via the Stability API.",
+    "key_features": [
+      "Open-source weights",
+      "SD 3.5 Large, Medium, Turbo",
+      "Runs locally on consumer GPUs",
+      "Massive LoRA / community ecosystem"
+    ],
+    "best_for": [
+      "local generation",
+      "custom fine-tuning",
+      "batch pipelines",
+      "developer prototypes"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "recraft",
+    "name": "Recraft",
+    "vendor": "Recraft",
+    "category": "image",
+    "official_url": "https://www.recraft.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Recraft is the AI design studio for creators and sellers — famous for its high-quality vector / SVG generation and reusable brand styles.",
+    "key_features": [
+      "Best-in-class vector / SVG output",
+      "Reusable custom brand styles",
+      "Team collaboration & SSO",
+      "Free plan with 30 daily credits"
+    ],
+    "best_for": [
+      "logo design",
+      "vector icons",
+      "marketing assets",
+      "brand consistency"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "leonardo",
+    "name": "Leonardo.Ai",
+    "vendor": "Leonardo",
+    "category": "image",
+    "official_url": "https://leonardo.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Leonardo.Ai is a creator-first platform for AI images and short-form video, popular for game-art and pre-trained style models.",
+    "key_features": [
+      "Pre-trained + custom model training",
+      "Motion / video generation",
+      "Real-time image editing",
+      "Free daily generations"
+    ],
+    "best_for": [
+      "game asset concepting",
+      "character art",
+      "product renders",
+      "iterative design"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "playground",
+    "name": "Playground",
+    "vendor": "Playground",
+    "category": "image",
+    "official_url": "https://playground.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Playground is a browser-based AI image tool used by 13M+ people. Supports PGv3, Nano Banana, Seedream, templates, upscaling and commercial use.",
+    "key_features": [
+      "Multi-model workflow",
+      "Templates & upscaling",
+      "Free credits daily",
+      "Web-based (no install)"
+    ],
+    "best_for": [
+      "quick social visuals",
+      "marketing mockups",
+      "template design",
+      "product hero images"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "adobe-firefly",
+    "name": "Adobe Firefly",
+    "vendor": "Adobe",
+    "category": "image",
+    "official_url": "https://www.adobe.com/products/firefly.html",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Adobe Firefly is the commercially-safe AI image, video, audio and vector generator baked into Photoshop, Illustrator and the Firefly web app.",
+    "key_features": [
+      "Trained on licensed content only",
+      "Deep Photoshop / Illustrator integration",
+      "Vector, image, video and audio",
+      "Enterprise IP indemnification"
+    ],
+    "best_for": [
+      "enterprise design",
+      "brand-safe generation",
+      "photo editing",
+      "vector graphics"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "suno",
+    "name": "Suno v6",
+    "vendor": "Suno",
+    "category": "music",
+    "official_url": "https://suno.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Suno is the leading AI music generator — turn a prompt into a full song with vocals in under a minute. Pro plan $10/mo, Premier $30/mo, generous free tier.",
+    "key_features": [
+      "Full songs with AI vocals",
+      "Lyric generator built-in",
+      "Extend, remix and edit stems",
+      "Commercial rights on paid plans"
+    ],
+    "best_for": [
+      "indie music",
+      "youtube background music",
+      "jingles",
+      "quick song ideas"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "udio",
+    "name": "Udio",
+    "vendor": "Uncharted Labs",
+    "category": "music",
+    "official_url": "https://www.udio.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Udio is Suno's biggest rival — text-to-music with polished vocal timbres, inpainting for track editing and generous free tier.",
+    "key_features": [
+      "High-quality AI vocals",
+      "Inpainting for section editing",
+      "Style + lyric prompt combos",
+      "Extend and remix tracks"
+    ],
+    "best_for": [
+      "pop songwriting",
+      "podcast intros",
+      "video game music",
+      "song remixes"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "haimian",
+    "name": "Haimian Music",
+    "vendor": "ByteDance",
+    "category": "music",
+    "official_url": "https://www.haimian.com/",
+    "affiliate_url": "",
+    "pricing_model": "free",
+    "starting_price_usd": 0,
+    "free_tier": true,
+    "description_en": "ByteDance's Haimian Music (海绵音乐) is a free AI music platform powered by the Doubao model — generate full songs with Chinese/English lyrics in seconds.",
+    "key_features": [
+      "Free AI song generation",
+      "Doubao large model backbone",
+      "Chinese + English vocals",
+      "Genre + mood presets"
+    ],
+    "best_for": [
+      "short video bgm",
+      "chinese pop",
+      "quick jingles",
+      "hobby songwriting"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "riffusion",
+    "name": "Riffusion",
+    "vendor": "Riffusion",
+    "category": "music",
+    "official_url": "https://www.riffusion.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 0,
+    "free_tier": true,
+    "description_en": "Riffusion generates original songs directly in the browser using stable-diffusion-style spectrograms. Free, no signup required to try.",
+    "key_features": [
+      "Free browser-based music generation",
+      "Spectrogram-to-audio pipeline",
+      "Genre + mood prompts",
+      "Open-source model available"
+    ],
+    "best_for": [
+      "experimental music",
+      "loopable riffs",
+      "background loops",
+      "quick prototyping"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "aiva",
+    "name": "AIVA",
+    "vendor": "AIVA Technologies",
+    "category": "music",
+    "official_url": "https://www.aiva.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 15,
+    "free_tier": true,
+    "description_en": "AIVA is a composition-first AI music tool trained on 30K+ classical scores. Exports multi-track MIDI, ideal for orchestral and cinematic scoring.",
+    "key_features": [
+      "250+ musical styles",
+      "MIDI + stems export",
+      "Custom style model training",
+      "First AI composer registered with SACEM"
+    ],
+    "best_for": [
+      "film scoring",
+      "orchestral music",
+      "game soundtracks",
+      "cinematic cues"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "beatoven",
+    "name": "Beatoven.ai",
+    "vendor": "Beatoven",
+    "category": "music",
+    "official_url": "https://www.beatoven.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 6,
+    "free_tier": true,
+    "description_en": "Beatoven.ai is a Fairly Trained certified royalty-free AI music generator, powered by the in-house maestro model. Every download ships with a commercial license.",
+    "key_features": [
+      "Fairly Trained certification",
+      "Royalty-free with commercial license",
+      "maestro model for music + SFX",
+      "API for developers"
+    ],
+    "best_for": [
+      "youtube music",
+      "podcast bgm",
+      "brand safe content",
+      "sfx generation"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "soundraw",
+    "name": "SOUNDRAW",
+    "vendor": "SOUNDRAW",
+    "category": "music",
+    "official_url": "https://soundraw.io/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 17,
+    "free_tier": true,
+    "description_en": "SOUNDRAW trains only on in-house music, making every generated beat copyright-safe. Popular with YouTubers and TikTok creators.",
+    "key_features": [
+      "100% copyright-safe AI training",
+      "Fine-grained mixer editing",
+      "Genre + mood + length filters",
+      "Unlimited downloads on subscription"
+    ],
+    "best_for": [
+      "youtube background music",
+      "instagram reels",
+      "tiktok bgm",
+      "streamers"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "loudly",
+    "name": "Loudly",
+    "vendor": "Loudly",
+    "category": "music",
+    "official_url": "https://www.loudly.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 8,
+    "free_tier": true,
+    "description_en": "Loudly is a Berlin-based AI music platform generating three studio-quality tracks per prompt. Royalty-free, ethical AI, mastered exports.",
+    "key_features": [
+      "3 track variations per generation",
+      "Ethical AI training",
+      "Music API for developers",
+      "Mastered exports (WAV, MP3, stems)"
+    ],
+    "best_for": [
+      "ads and marketing",
+      "podcasts",
+      "distributed original music",
+      "developer apis"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "mubert",
+    "name": "Mubert",
+    "vendor": "Mubert",
+    "category": "music",
+    "official_url": "https://mubert.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Mubert has generated 200M+ AI tracks. Choose between Mubert Render (for creators), Mubert Studio (for artists) and Mubert API (for products).",
+    "key_features": [
+      "200M+ tracks generated",
+      "150+ genres and moods",
+      "Music API for apps",
+      "Duration-aware BPM filtering"
+    ],
+    "best_for": [
+      "streamer bgm",
+      "app soundtracks",
+      "meditation loops",
+      "podcast intros"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "boomy",
+    "name": "Boomy",
+    "vendor": "Boomy Corporation",
+    "category": "music",
+    "official_url": "https://boomy.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Boomy lets anyone create original songs — even without musical training — and monetize them with full commercial rights via Spotify, Apple Music and more.",
+    "key_features": [
+      "Zero-skill music creation",
+      "Distribute & monetize via streaming platforms",
+      "Full commercial rights",
+      "Generative music API"
+    ],
+    "best_for": [
+      "hobbyist songwriters",
+      "streaming royalties",
+      "beginner producers",
+      "playlist bgm"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "chatgpt",
+    "name": "ChatGPT",
+    "vendor": "OpenAI",
+    "category": "writing",
+    "official_url": "https://chatgpt.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "OpenAI's ChatGPT is the most-used AI writing assistant. Plus plan $20/mo unlocks GPT-5 class models, Pro at $200/mo unlocks unlimited advanced reasoning.",
+    "key_features": [
+      "Latest GPT-5 class models",
+      "Custom GPTs and Projects",
+      "Voice, image and file inputs",
+      "Free tier with GPT-4o mini"
+    ],
+    "best_for": [
+      "blogging",
+      "marketing copy",
+      "brainstorming",
+      "coding assistant"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "claude",
+    "name": "Claude",
+    "vendor": "Anthropic",
+    "category": "writing",
+    "official_url": "https://claude.ai/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "Anthropic's Claude excels at long-context writing, nuanced editing and coding. Claude Pro $20/mo, Team plans available, plus a solid free tier.",
+    "key_features": [
+      "200K+ context window",
+      "Best-in-class writing polish",
+      "Projects & artifacts",
+      "Claude Code for developers"
+    ],
+    "best_for": [
+      "long-form writing",
+      "editing",
+      "research summarization",
+      "programming"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "gemini",
+    "name": "Gemini",
+    "vendor": "Google",
+    "category": "writing",
+    "official_url": "https://gemini.google.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "Google Gemini brings the Gemini family of models to consumers. Free tier is generous; Google AI Pro $20/mo unlocks Gemini 3 Pro and 2TB Drive storage.",
+    "key_features": [
+      "Gemini 3 Pro model",
+      "Deep Google Workspace integration",
+      "Multimodal input (image, video, audio)",
+      "2TB storage bundled with Pro"
+    ],
+    "best_for": [
+      "gmail drafting",
+      "docs writing",
+      "multimodal analysis",
+      "coding"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "vendor": "DeepSeek",
+    "category": "writing",
+    "official_url": "https://www.deepseek.com/",
+    "affiliate_url": "",
+    "pricing_model": "usage-based",
+    "starting_price_usd": 0,
+    "free_tier": true,
+    "description_en": "DeepSeek is the cost-leader among frontier LLMs. Free web chat and API pricing 10-25× cheaper than GPT-class models — huge for high-volume workflows.",
+    "key_features": [
+      "Best price-per-token in the market",
+      "V4 chat + reasoner models",
+      "Open weights for many versions",
+      "Free web chat"
+    ],
+    "best_for": [
+      "high-volume workloads",
+      "coding",
+      "data pipelines",
+      "budget agents"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "vendor": "Perplexity AI",
+    "category": "writing",
+    "official_url": "https://www.perplexity.ai/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 20,
+    "free_tier": true,
+    "description_en": "Perplexity is the answer engine for research writing — every answer cites its sources. Pro at $20/mo unlocks GPT-5 / Claude / Sonar deep research.",
+    "key_features": [
+      "Every answer cites sources",
+      "Deep research mode",
+      "Multi-model choice (GPT-5, Claude, Sonar)",
+      "Free tier with unlimited basic search"
+    ],
+    "best_for": [
+      "research writing",
+      "fact-checking",
+      "market analysis",
+      "citations"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "copy-ai",
+    "name": "Copy.ai",
+    "vendor": "Copy.ai",
+    "category": "writing",
+    "official_url": "https://www.copy.ai/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 36,
+    "free_tier": true,
+    "description_en": "Copy.ai is a Go-To-Market AI platform used by 17M+ marketers. 90+ workflows for prospecting, content, deal coaching and outbound emails.",
+    "key_features": [
+      "90+ prebuilt marketing workflows",
+      "Brand voice control",
+      "Multi-language output",
+      "Chat + workflow modes"
+    ],
+    "best_for": [
+      "marketing content",
+      "outbound emails",
+      "prospecting",
+      "gtm teams"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "jasper",
+    "name": "Jasper",
+    "vendor": "Jasper",
+    "category": "writing",
+    "official_url": "https://www.jasper.ai/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 49,
+    "free_tier": false,
+    "description_en": "Jasper is the enterprise marketing AI platform with 100+ specialized agents for content pipelines, GEO/AI search optimization and campaign orchestration.",
+    "key_features": [
+      "100+ specialized marketing agents",
+      "Content pipelines",
+      "GEO / AI search optimization",
+      "Enterprise brand voice"
+    ],
+    "best_for": [
+      "marketing teams",
+      "brand voice",
+      "seo content",
+      "campaign automation"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "grammarly",
+    "name": "Grammarly",
+    "vendor": "Grammarly",
+    "category": "writing",
+    "official_url": "https://www.grammarly.com/",
+    "affiliate_url": "",
+    "pricing_model": "freemium",
+    "starting_price_usd": 12,
+    "free_tier": true,
+    "description_en": "Grammarly is the writing assistant used by 30M+ people. Pro at $12/mo (annual) adds tone rewrites, brand voice and 2,000 AI prompts.",
+    "key_features": [
+      "Real-time grammar & tone",
+      "AI rewrites and generative prompts",
+      "Brand voice consistency",
+      "Works in every browser and app"
+    ],
+    "best_for": [
+      "business writing",
+      "email",
+      "essays",
+      "team style consistency"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "vendor": "Writesonic",
+    "category": "writing",
+    "official_url": "https://writesonic.com/",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 39,
+    "free_tier": true,
+    "description_en": "Writesonic is a full-stack SEO content platform with AI article writer, Chatsonic chatbot builder and GEO optimization. Free tier + paid plans from $39/mo.",
+    "key_features": [
+      "SEO-focused article writer",
+      "Chatsonic (real-time web + citations)",
+      "GEO / AI-search optimization",
+      "Multiple brand voices"
+    ],
+    "best_for": [
+      "seo articles",
+      "chatbots",
+      "landing page copy",
+      "programmatic seo"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  },
+  {
+    "slug": "notion-ai",
+    "name": "Notion AI",
+    "vendor": "Notion",
+    "category": "writing",
+    "official_url": "https://www.notion.com/product/ai",
+    "affiliate_url": "",
+    "pricing_model": "subscription",
+    "starting_price_usd": 10,
+    "free_tier": true,
+    "description_en": "Notion AI is baked into every Notion workspace — write, summarize, ask across all your pages, and now automate work with Notion Agents.",
+    "key_features": [
+      "AI inside your Notion pages",
+      "Custom Notion Agents",
+      "Cross-workspace Q&A",
+      "Task routing & reporting agents"
+    ],
+    "best_for": [
+      "team wikis",
+      "meeting notes",
+      "knowledge Q&A",
+      "workflow automation"
+    ],
+    "compatible_prompt_slugs": [],
+    "logo_url": "",
+    "screenshot_urls": [],
+    "last_updated": "2026-07-18",
+    "version": "1.0"
+  }
+]

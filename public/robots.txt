@@ -1,0 +1,6 @@
+# Placeholder robots.txt - regenerate via `npm run sitemap` after building
+User-agent: *
+Allow: /
+Disallow: /_next/
+
+Sitemap: https://YOUR_DOMAIN_PLACEHOLDER.com/sitemap.xml
